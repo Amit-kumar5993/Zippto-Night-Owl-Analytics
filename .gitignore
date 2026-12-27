@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.key
+*.pem
+*.secrets
+data/raw/
+data/processed/orders_clean.parquet
