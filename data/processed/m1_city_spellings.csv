@@ -1,0 +1,14 @@
+city_raw,city_canonical,raw_rows,pct
+Bengaluru,Bengaluru,80300,23.6
+bengaluru ,Bengaluru,11624,3.42
+Bangalore,Bengaluru,11578,3.4
+BLR,Bengaluru,11501,3.38
+Gurugram,Gurugram,42640,12.53
+Gurgaon,Gurugram,9228,2.71
+gurugram,Gurugram,9088,2.67
+Hyderabad,Hyderabad,42111,12.38
+hyderabad ,Hyderabad,9041,2.66
+Hyd,Hyderabad,9035,2.66
+Mumbai,Mumbai,72839,21.41
+Bombay,Mumbai,15687,4.61
+mumbai,Mumbai,15577,4.58

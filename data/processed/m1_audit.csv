@@ -1,0 +1,12 @@
+metric,row_count
+raw_total,340249
+raw_utc_rows (legacy_pos),102224
+raw_non_canonical_city_spelling,102359
+raw_duplicate_order_id_rows,3702
+after_dedup_unique_order_id,336547
+removed_test_orders_after_dedup,900
+clean_all_statuses,335647
+clean_refund_rows_linked,10005
+clean_cancelled_rows,8661
+clean_delivered_all_16w,316981
+clean_delivered_since_launch,173726

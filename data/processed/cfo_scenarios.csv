@@ -1,0 +1,5 @@
+city,ctrl_scaled_orders_8w,ctrl_var_cm_per_ord,ctrl_scaled_var_cm_8w,fixed_store_cost_8w,ctrl_scaled_total_cm_8w,ctrl_scaled_cm_per_ord
+Bengaluru,9552.0,61.83,590630.0,515200.0,75430.0,7.9
+Gurugram,4727.0,61.08,288698.0,515200.0,-226502.0,-47.92
+Hyderabad,4809.0,63.28,304329.0,515200.0,-210871.0,-43.85
+Mumbai,8220.0,61.93,509114.0,515200.0,-6086.0,-0.74

@@ -1,0 +1,9 @@
+experiment_group,city,night_orders,aov_gmv,avg_discount,avg_fee,var_cm_per_order,breakeven_orders_per_store_night,actual_orders_per_store_night
+control,Bengaluru,4731,473.65,10.78,25.0,61.83,37.2,21.1
+free_delivery,Bengaluru,5339,480.58,10.71,0.0,38.37,59.9,23.8
+control,Gurugram,2385,470.52,11.07,25.0,61.08,37.7,10.6
+free_delivery,Gurugram,2854,472.12,10.79,0.0,36.49,63.0,12.7
+control,Hyderabad,2406,480.8,11.36,25.0,63.28,36.3,10.7
+free_delivery,Hyderabad,2655,475.86,10.82,0.0,37.31,61.6,11.9
+control,Mumbai,4067,474.24,10.91,25.0,61.93,37.1,18.2
+free_delivery,Mumbai,4906,471.86,10.66,0.0,36.47,63.1,21.9
